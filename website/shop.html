@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop all bags | Zip</title>
+  <meta name="description" content="See all Zip bags. Filter clutches, little handle bags, shoulder bags and big bags by colour and price.">
+  <meta name="theme-color" content="#ffcedb">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zip">
+  <meta property="og:title" content="Shop all bags | Zip">
+  <meta property="og:description" content="See all Zip bags. Filter clutches, little handle bags, shoulder bags and big bags by colour and price.">
+  <link rel="icon" href="images/emblem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <a class="logo" href="index.html"><img src="images/logo.svg" alt="Zip, home" width="85" height="40"></a>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="shop.html" aria-current="page">Shop</a></li>
+          <li><a href="index.html#restock">Restocks</a></li>
+        </ul>
+        <ul>
+          <li><a href="story.html">Our story</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="bag-link" href="bag.html"><img src="images/stickers/bag.svg" alt="" width="30" height="30"><span data-bag-count>0</span></a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-head grid-paper">
+      <div class="wrap">
+        <h1>All the Bags</h1>
+        <p>Twelve styles, each named after a cherry. Filter by type, colour or price.</p>
+      </div>
+    </section>
+    <div class="wrap shop-layout">
+      <button type="button" class="btn line filter-toggle" aria-expanded="false" aria-controls="filters">Show filters</button>
+      <aside aria-label="Filters">
+        <form class="filters" id="filters">
+          <div class="field">
+            <label for="search">Search</label>
+            <input type="search" id="search" name="search" placeholder="Try “teal fringe”">
+          </div>
+          <fieldset id="categories"><legend>Type</legend></fieldset>
+          <fieldset><legend>Colour</legend><div class="swatches" id="colours"></div></fieldset>
+          <div class="field">
+            <label for="price">Price up to <span id="max-price">€160</span></label>
+            <input type="range" id="price" name="price" min="60" max="160" step="10" value="160">
+          </div>
+          <label class="check"><input type="checkbox" id="saved-only" name="saved">Saved bags only</label>
+          <button type="submit" class="btn">Show bags</button>
+          <button type="button" class="link-btn" id="clear">Clear filters</button>
+        </form>
+      </aside>
+      <section aria-label="Bags">
+        <h2 class="sr-only">Bags</h2>
+        <div class="shop-bar">
+          <p id="result-count" role="status"></p>
+          <label>Sort by
+            <select id="sort">
+              <option value="favourites">Favourites first</option>
+              <option value="newest">Newest</option>
+              <option value="low">Price, low to high</option>
+              <option value="high">Price, high to low</option>
+              <option value="name">Name</option>
+            </select>
+          </label>
+        </div>
+        <ul class="cards" id="results"></ul>
+        <div class="empty" id="empty" hidden>
+          <img src="images/stickers/bag.svg" alt="" width="84" height="84">
+          <h2>No bags match those filters</h2>
+          <p></p>
+          <button type="button" class="btn">Clear filters</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="wrap">
+      <div class="foot-grid">
+        <section>
+          <img src="images/logo-cream.svg" alt="Zip" width="119" height="56">
+          <p class="foot-note">Bags named after cherries, made to be carried every day.</p>
+        </section>
+        <nav aria-label="Shop by type">
+          <h2>Shop</h2>
+          <ul class="links">
+            <li><a href="shop.html#clutch">Clutches</a></li>
+            <li><a href="shop.html#shoulder">Shoulder bags</a></li>
+            <li><a href="shop.html#mini">Little handle bags</a></li>
+            <li><a href="shop.html#tote">Big bags</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Help">
+          <h2>Help</h2>
+          <ul class="links">
+            <li><a href="shop.html#saved">Saved bags</a></li>
+            <li><a href="bag.html">Your bag</a></li>
+            <li><a href="contact.html#faq">Delivery and returns</a></li>
+            <li><a href="story.html#care">Bag care</a></li>
+          </ul>
+        </nav>
+        <section>
+          <h2>Visit</h2>
+          <address>Rr. Nënë Tereza 14<br>10000 Prishtinë, Kosovo<br><a href="mailto:hello@zip.example">hello@zip.example</a></address>
+        </section>
+      </div>
+      <p class="foot-end">&copy; <span data-year>2026</span> Zip. A student project: the shop, address and orders are not real.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="wrap">Turn on JavaScript to see the bags and use the shop.</p></noscript>
+
+  <script src="js/vendor/jquery-3.7.1.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/photo-config.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/photos.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>
