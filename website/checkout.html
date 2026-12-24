@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout | Zip</title>
+  <meta name="description" content="Enter your delivery details and choose how to pay for your Zip order.">
+  <meta name="theme-color" content="#ffcedb">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zip">
+  <meta property="og:title" content="Checkout | Zip">
+  <meta property="og:description" content="Enter your delivery details and choose how to pay for your Zip order.">
+  <link rel="icon" href="images/emblem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <a class="logo" href="index.html"><img src="images/logo.svg" alt="Zip, home" width="85" height="40"></a>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="index.html#restock">Restocks</a></li>
+        </ul>
+        <ul>
+          <li><a href="story.html">Our story</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="bag-link" href="bag.html"><img src="images/stickers/bag.svg" alt="" width="30" height="30"><span data-bag-count>0</span></a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <header class="page-head" id="checkout-head"><h1>Checkout</h1></header>
+      <div class="two-col" id="checkout" hidden>
+        <form class="checkout-form" id="checkout-form">
+          <section aria-labelledby="c1">
+            <h2 id="c1">Your details</h2>
+            <div class="form-grid">
+          <div class="field full">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" data-rules="required name" data-empty="Enter your full name." aria-required="true" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" data-rules="required email" data-empty="Enter your email address." aria-required="true" autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" data-rules="required phone" data-empty="Enter a phone number for the courier." aria-required="true" autocomplete="tel">
+          </div>
+            </div>
+          </section>
+          <section aria-labelledby="c2">
+            <h2 id="c2">Delivery</h2>
+            <div class="form-grid">
+          <div class="field full">
+            <label for="address">Street and number</label>
+            <input type="text" id="address" name="address" data-rules="required" data-empty="Enter your street and number." aria-required="true" autocomplete="address-line1">
+          </div>
+          <div class="field">
+            <label for="city">City</label>
+            <input type="text" id="city" name="city" data-rules="required name" data-empty="Enter your city." aria-required="true" autocomplete="address-level2">
+          </div>
+              <div class="field"><label for="country">Country</label><select id="country" name="country" autocomplete="country"></select></div>
+              <div class="field full"><label for="note">Note for the courier (optional)</label><textarea id="note" name="note" maxlength="200" rows="3"></textarea></div>
+            </div>
+          </section>
+          <section aria-labelledby="c3">
+            <h2 id="c3">Payment</h2>
+            <fieldset class="options">
+              <legend class="sr-only">Payment method</legend>
+              <label class="option"><input type="radio" name="payment" id="cash" value="cash" checked><span><b>Cash on delivery</b><span id="cash-note"></span></span></label>
+              <label class="option"><input type="radio" name="payment" id="bank" value="bank"><span><b>Bank transfer</b>We send the details with your order confirmation.</span></label>
+            </fieldset>
+          </section>
+          <div>
+            <label class="check"><input type="checkbox" id="terms" name="terms" data-rules="required" data-empty="Tick the box to place your order.">I agree to the delivery and return terms</label>
+          </div>
+          <button class="btn red" type="submit">Place order</button>
+        </form>
+        <section class="summary" aria-labelledby="sum-title">
+          <h2 id="sum-title">Your order</h2>
+          <ul class="mini-lines" id="mini"></ul>
+          <dl id="sums"></dl>
+          <p id="arrival"></p>
+          <a href="bag.html">Change your bag</a>
+        </section>
+      </div>
+      <div class="empty page-end" id="nothing" hidden>
+        <img src="images/stickers/bag.svg" alt="" width="84" height="84">
+        <h2>Your bag is empty</h2>
+        <p>Add a bag first, then come back to check out.</p>
+        <a class="btn" href="shop.html">Shop the bags</a>
+      </div>
+      <section class="done" id="done" tabindex="-1" aria-labelledby="done-title" hidden>
+        <div class="scallop">
+          <img src="images/emblem.svg" alt="" width="96" height="96">
+          <h2 id="done-title">Thank you</h2>
+          <p class="foot-note">Order number</p>
+          <p class="code" id="done-number"></p>
+          <p id="done-text"></p>
+          <a class="btn" href="shop.html">Keep shopping</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="wrap">
+      <div class="foot-grid">
+        <section>
+          <img src="images/logo-cream.svg" alt="Zip" width="119" height="56">
+          <p class="foot-note">Bags named after cherries, made to be carried every day.</p>
+        </section>
+        <nav aria-label="Shop by type">
+          <h2>Shop</h2>
+          <ul class="links">
+            <li><a href="shop.html#clutch">Clutches</a></li>
+            <li><a href="shop.html#shoulder">Shoulder bags</a></li>
+            <li><a href="shop.html#mini">Little handle bags</a></li>
+            <li><a href="shop.html#tote">Big bags</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Help">
+          <h2>Help</h2>
+          <ul class="links">
+            <li><a href="shop.html#saved">Saved bags</a></li>
+            <li><a href="bag.html">Your bag</a></li>
+            <li><a href="contact.html#faq">Delivery and returns</a></li>
+            <li><a href="story.html#care">Bag care</a></li>
+          </ul>
+        </nav>
+        <section>
+          <h2>Visit</h2>
+          <address>Rr. Nënë Tereza 14<br>10000 Prishtinë, Kosovo<br><a href="mailto:hello@zip.example">hello@zip.example</a></address>
+        </section>
+      </div>
+      <p class="foot-end">&copy; <span data-year>2026</span> Zip. A student project: the shop, address and orders are not real.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="wrap">Turn on JavaScript to see the bags and use the shop.</p></noscript>
+
+  <script src="js/vendor/jquery-3.7.1.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/photo-config.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/photos.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

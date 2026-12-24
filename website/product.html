@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bag details | Zip</title>
+  <meta name="description" content="Colours, size, material and delivery for this Zip bag. Add up to three initials.">
+  <meta name="theme-color" content="#ffcedb">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zip">
+  <meta property="og:title" content="Bag details | Zip">
+  <meta property="og:description" content="Colours, size, material and delivery for this Zip bag. Add up to three initials.">
+  <link rel="icon" href="images/emblem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <a class="logo" href="index.html"><img src="images/logo.svg" alt="Zip, home" width="85" height="40"></a>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="index.html#restock">Restocks</a></li>
+        </ul>
+        <ul>
+          <li><a href="story.html">Our story</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="bag-link" href="bag.html"><img src="images/stickers/bag.svg" alt="" width="30" height="30"><span data-bag-count>0</span></a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol class="trail"><li><a href="shop.html">Shop</a></li><li><a id="crumb-category" href="shop.html">Bags</a></li><li aria-current="page" data-name>Zip bag</li></ol>
+      </nav>
+      <article class="product">
+        <div class="gallery">
+          <div id="main-photo"></div>
+          <div class="thumbs" id="thumbs"></div>
+        </div>
+        <div class="buy">
+          <h1 data-name>Zip bag</h1>
+          <p id="kind"></p>
+          <p class="price" id="price" aria-live="polite"></p>
+          <p id="text"></p>
+          <form id="buy-form">
+            <fieldset><legend>Colour: <span id="colour-name"></span></legend><div class="swatches" id="colour-options"></div></fieldset>
+            <div class="monogram">
+          <div class="field">
+            <label for="initials">Your initials (optional)</label>
+            <span class="hint" id="initials-hint">Up to three letters, €12</span>
+            <input type="text" id="initials" name="initials" data-rules="initials" aria-describedby="initials-hint" maxlength="3" autocomplete="off">
+          </div>
+              <div class="patch scallop" id="patch" aria-hidden="true">abc</div>
+            </div>
+            <div>
+              <div class="qty" role="group" aria-label="Quantity"><button type="button" id="less" aria-label="One less">&minus;</button><output id="qty">1</output><button type="button" id="more" aria-label="One more">+</button></div>
+              <span class="stock" id="stock" role="status"></span>
+            </div>
+            <div class="buy-row"><button class="btn red" type="submit">Add to bag</button><span id="save-slot"></span></div>
+          </form>
+          <div class="accordion">
+            <h2><button type="button" aria-expanded="true" aria-controls="p-size">Size and material</button></h2>
+            <div class="panel open" id="p-size"><table class="facts"><tbody id="facts"></tbody></table></div>
+            <h2><button type="button" aria-expanded="false" aria-controls="p-delivery">Delivery and returns</button></h2>
+            <div class="panel" id="p-delivery"><p id="arrives"></p><p>Return an unused bag within 14 days for a full refund. Bags with initials can only be returned if something is wrong with them.</p></div>
+            <h2><button type="button" aria-expanded="false" aria-controls="p-care">Care</button></h2>
+            <div class="panel" id="p-care"><p>Comb fringe and tassels with your fingers and keep the bag out of heavy rain. <a href="story.html#care">See the care guide</a>.</p></div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <section class="band-pink" aria-labelledby="related-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="related-title">You May Also Like</h2></div>
+        <ul class="cards four" id="related"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="wrap">
+      <div class="foot-grid">
+        <section>
+          <img src="images/logo-cream.svg" alt="Zip" width="119" height="56">
+          <p class="foot-note">Bags named after cherries, made to be carried every day.</p>
+        </section>
+        <nav aria-label="Shop by type">
+          <h2>Shop</h2>
+          <ul class="links">
+            <li><a href="shop.html#clutch">Clutches</a></li>
+            <li><a href="shop.html#shoulder">Shoulder bags</a></li>
+            <li><a href="shop.html#mini">Little handle bags</a></li>
+            <li><a href="shop.html#tote">Big bags</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Help">
+          <h2>Help</h2>
+          <ul class="links">
+            <li><a href="shop.html#saved">Saved bags</a></li>
+            <li><a href="bag.html">Your bag</a></li>
+            <li><a href="contact.html#faq">Delivery and returns</a></li>
+            <li><a href="story.html#care">Bag care</a></li>
+          </ul>
+        </nav>
+        <section>
+          <h2>Visit</h2>
+          <address>Rr. Nënë Tereza 14<br>10000 Prishtinë, Kosovo<br><a href="mailto:hello@zip.example">hello@zip.example</a></address>
+        </section>
+      </div>
+      <p class="foot-end">&copy; <span data-year>2026</span> Zip. A student project: the shop, address and orders are not real.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="wrap">Turn on JavaScript to see the bags and use the shop.</p></noscript>
+
+  <script src="js/vendor/jquery-3.7.1.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/photo-config.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/photos.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>
