@@ -13,7 +13,6 @@ The brand is called Zip. Every bag is named after a cherry variety.
 
 - [Documentation](docs/DOCUMENTATION.md): each requirement and where it is in the code
 - [GitHub](docs/GITHUB.md): how the work is organised
-- [Presentation](docs/PRESENTATION.md): the plan for presenting
 
 ## Photos
 
@@ -29,7 +28,7 @@ The header and footer of the React page link to the main site. Its address is in
 
 ## Credits
 
-Bag photos and the Star Tote pattern: *(add the owners)*
+Bag photos and the Star Tote pattern: Pinterest
 
 Visual reference: website design for "Nectar" by ATNN Design. The logo, drawings and texts here are new.
 Fonts: Fraunces, Figtree, Sacramento (SIL Open Font License); the logo is drawn from Gravitas One. Libraries: jQuery, React, Material UI, Vite.
